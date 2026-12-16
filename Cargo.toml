@@ -1,0 +1,6 @@
+[package]
+name = "renzu-grid"
+version = "0.1.0"
+edition = "2024"
+description = "Headless contracts for coordinating media assets, workflows and processing tasks"
+license-file = "LICENSE"
