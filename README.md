@@ -34,3 +34,7 @@ The Rust library defines the data model and component contracts for review. It h
 Read the [architecture and open questions](docs/architecture.md) for the deployment model, a RAW-to-JPEG walkthrough, failure handling, and examples of parallel work and multi-asset output.
 
 Run `cargo check --offline --all-targets` to check the library and `cargo test --offline --doc` to compile the design examples. Use `cargo doc --offline --no-deps` to browse the contracts locally.
+
+## License
+
+Renzu Grid is licensed under the [MIT License](LICENSE).
